@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36301.6 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Day05_TodoApp", "Day05_TodoApp\Day05_TodoApp.csproj", "{79EBDEC8-3F0F-459E-A8E2-C449A39DE43A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{79EBDEC8-3F0F-459E-A8E2-C449A39DE43A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{79EBDEC8-3F0F-459E-A8E2-C449A39DE43A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{79EBDEC8-3F0F-459E-A8E2-C449A39DE43A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{79EBDEC8-3F0F-459E-A8E2-C449A39DE43A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F97CC177-548E-4109-825F-299816E3103D}
+	EndGlobalSection
+EndGlobal

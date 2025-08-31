@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Day‑05 • To‑Do (LocalStorage)</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="hero">
+      <h1>Yapılacaklar</h1>
+      <form id="addForm" class="add" aria-describedby="addErr">
+        <input id="newTodo" type="text" placeholder="Yeni görev ekle..." autocomplete="off" aria-label="Yeni görev" required minlength="1" />
+        <button class="btn" type="submit">Ekle</button>
+      </form>
+      <small id="addErr" class="err" aria-live="polite"></small>
+    </header>
+
+    <section class="controls">
+      <fieldset class="filters" role="radiogroup" aria-label="Filtre">
+        <label><input type="radio" name="filter" value="all" checked> Tümü</label>
+        <label><input type="radio" name="filter" value="active"> Aktif</label>
+        <label><input type="radio" name="filter" value="completed"> Tamamlanan</label>
+      </fieldset>
+      <button id="clearCompleted" class="link" type="button">Tamamlananları temizle</button>
+      <span id="leftCount" class="count" aria-live="polite"></span>
+    </section>
+
+    <ul id="list" class="list" aria-label="Görev listesi"></ul>
+    <div id="status" class="sr-only" aria-live="polite"></div>
+  </main>
+
+  <footer class="container footer">
+    <small>© 2025 Frontend30 • Day‑05</small>
+  </footer>
+
+  <script src="/app.js"></script>
+</body>
+</html>
